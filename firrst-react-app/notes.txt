@@ -1,0 +1,8 @@
+1) every file in react is known as component
+2) NAMING CONVENTION : first word of every word in component should be caps
+3) every component in react should be made in src and imported in App.js
+4)component are reusable and idependent bits of code which return HTML via render function
+5) Type of component
+        a) Class component:
+            i) react class component are js classes untill and unless it inherits from component
+                like: class demo extends component{}
